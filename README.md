@@ -1,17 +1,22 @@
-# mobile_article_app
+# Flutter Web App - Calculator & Library System
 
-A new Flutter project.
+## Cara Menjalankan Project
 
-## Getting Started
+1. Clone repository:
+   git clone https://github.com/DisRdy/mobileApp_calcu_perpus.git
 
-This project is a starting point for a Flutter application.
+2. Masuk ke folder:
+   cd mobileApp_calcu_perpus
 
-A few resources to get you started if this is your first Flutter project:
+3. Install dependencies:
+   flutter pub get
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+4. Jalankan di browser:
+   flutter run -d chrome
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Fitur
+
+* Calculator (Task 1)
+* Library Management System (Task 2)
+* Multi-page navigation
+* Responsive UI
